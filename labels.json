@@ -1,0 +1,32 @@
+[
+  {
+    "name": "status:queued",
+    "description": "待领取",
+    "color": "DDEBF7"
+  },
+  {
+    "name": "status:in-progress",
+    "description": "执行中",
+    "color": "1D76DB"
+  },
+  {
+    "name": "status:in-review",
+    "description": "已提交产出，等待独立验收",
+    "color": "FBCA04"
+  },
+  {
+    "name": "status:done",
+    "description": "已通过验收",
+    "color": "0E8A16"
+  },
+  {
+    "name": "status:blocked",
+    "description": "缺少输入或依赖，无法继续",
+    "color": "B60205"
+  },
+  {
+    "name": "status:needs-approval",
+    "description": "等待人工判断或授权",
+    "color": "5319E7"
+  }
+]
